@@ -1,0 +1,13 @@
+com\travigo\repository\MessageRepository.class
+com\travigo\repository\AgencyRepository.class
+com\travigo\repository\ReviewRepository.class
+com\travigo\controller\RequestController.class
+com\travigo\repository\TravelRequestRepository.class
+com\travigo\entity\Agency.class
+com\travigo\entity\Review.class
+com\travigo\controller\FileUploadController.class
+com\travigo\entity\TravelRequest.class
+com\travigo\entity\Message.class
+com\travigo\TravigoApplication.class
+com\travigo\entity\User.class
+com\travigo\config\WebConfig.class
